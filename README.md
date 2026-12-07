@@ -10,6 +10,8 @@ Meshtastic は公衆向け一斉警報の代替ではありません。本プロ
   日本語版（本体）。作成日 2026/03/30。
 - [Meshtastic Disaster Operations Protocol Version 3.8 (English)](meshtastic_disaster_protocol_v3.8_en.md)
   上記の英語版。
+- [Meshtastic 災害運用クライアント 現行仕様まとめ](meshtastic_ledger_current_spec_2026-04-02.md)
+  プロトコルの台帳・短報管理ソフトウェアにあたるクライアントアプリの構想仕様。台帳は「レジャー（Ledger）」と呼称する。作成日 2026/04/02。
 
 ## 概要
 
