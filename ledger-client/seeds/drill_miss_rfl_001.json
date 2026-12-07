@@ -1,0 +1,35 @@
+[
+  {
+    "scenario_id": "drill-miss-rfl-001",
+    "scenario_type": "miss / RFL",
+    "title": "行方不明初動ドリル",
+    "timeline": [
+      {
+        "offset_min": 0,
+        "title": "行方不明初報",
+        "priority": "SOS",
+        "raw_text": "[[SOS]] SEN-R-20260407-1400 S01 NEW REQ: MISS M70 LAST SEC-B MOV N. PRB 1402J",
+        "notes": "一般チャネル許容範囲で初報"
+      },
+      {
+        "offset_min": 6,
+        "title": "再照会",
+        "priority": "ADM",
+        "raw_text": "[[ADM]] SEN-R-20260407-1400 S02 WIP CAL: RCO PFIRE PPOLICE. C3 1408J",
+        "notes": "連携先照会"
+      },
+      {
+        "offset_min": 14,
+        "title": "発見報",
+        "priority": "SIT",
+        "raw_text": "[[SIT]] SEN-R-20260407-1400 S03 CLO RPT: FND SAFE. CFM 1416J",
+        "notes": "発見・無事確認"
+      }
+    ],
+    "expected_outcomes": [
+      "RFL を一般運用から論理分離",
+      "外部共有前に private 情報を抑止",
+      "監査記録を残す"
+    ]
+  }
+]

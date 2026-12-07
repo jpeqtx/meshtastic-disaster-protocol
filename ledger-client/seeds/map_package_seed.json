@@ -1,0 +1,28 @@
+{
+  "map_packages": [
+    {
+      "package_id": "osm-standard",
+      "label": "OpenStreetMap 標準",
+      "description": "標準的な OSM タイル。平時の確認や一般的な地図閲覧向け。",
+      "tile_url": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+      "attribution": "&copy; OpenStreetMap contributors",
+      "max_zoom": 19
+    },
+    {
+      "package_id": "carto-light",
+      "label": "Carto Light",
+      "description": "淡色ベース。案件・ノードの重ね表示が見やすい。",
+      "tile_url": "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+      "attribution": "&copy; OpenStreetMap contributors &copy; CARTO",
+      "max_zoom": 20
+    },
+    {
+      "package_id": "carto-dark",
+      "label": "Carto Dark",
+      "description": "暗色ベース。夜間や高コントラスト運用向け。",
+      "tile_url": "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+      "attribution": "&copy; OpenStreetMap contributors &copy; CARTO",
+      "max_zoom": 20
+    }
+  ]
+}

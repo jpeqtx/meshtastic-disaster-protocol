@@ -1,0 +1,28 @@
+[
+  {
+    "scenario_id": "drill-volcano-001",
+    "scenario_type": "volcano",
+    "title": "火山降灰ドリル",
+    "timeline": [
+      {
+        "offset_min": 0,
+        "title": "降灰初報",
+        "priority": "ALR",
+        "raw_text": "[[ALR]] KAG-V-20260407-0810 S01 NEW RPT: ASH SEAL. C3 0812J",
+        "notes": "視程・呼吸保護"
+      },
+      {
+        "offset_min": 11,
+        "title": "防護要請",
+        "priority": "SIT",
+        "raw_text": "[[SIT]] KAG-V-20260407-0810 S02 WIP REQ: PPE N95. C3 0823J",
+        "notes": "防護配布"
+      }
+    ],
+    "expected_outcomes": [
+      "ALR を使った初動",
+      "防護資材要求を短文化",
+      "行政向け bridge を生成"
+    ]
+  }
+]

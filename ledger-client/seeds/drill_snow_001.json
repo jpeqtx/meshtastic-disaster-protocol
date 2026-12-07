@@ -1,0 +1,28 @@
+[
+  {
+    "scenario_id": "drill-snow-001",
+    "scenario_type": "snow",
+    "title": "豪雪孤立ドリル",
+    "timeline": [
+      {
+        "offset_min": 0,
+        "title": "豪雪孤立初報",
+        "priority": "EMG",
+        "raw_text": "[[EMG]] NII-W-20260407-0630 S01 NEW RPT: OUT 8PAX WAT. C3 0632J",
+        "notes": "孤立と断水"
+      },
+      {
+        "offset_min": 13,
+        "title": "燃料要請",
+        "priority": "SIT",
+        "raw_text": "[[SIT]] NII-W-20260407-0630 S02 WIP REQ: GAS BAT FOO. C3 0645J",
+        "notes": "長期化対応"
+      }
+    ],
+    "expected_outcomes": [
+      "孤立・物資・燃料を短文化",
+      "長文化を抑止",
+      "継続監視を維持"
+    ]
+  }
+]

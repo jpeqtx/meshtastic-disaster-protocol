@@ -1,0 +1,5 @@
+{
+  "messages": [
+    {"incident_id": "SEED-Q-20260409-0900", "priority": "SIT", "seq": "S01", "status": "NEW", "action": "RPT", "body_raw": "SEED READY", "body_plain": "seed ready", "body_external": "seed ready", "confidence": "C3", "report_time": "0900J", "channel": 0, "node": "!seednode", "destination": "^all", "created_at": "2026-04-09T09:00:00", "source_mode": "seed", "direction": "outbound", "is_training": 0, "raw_text": "[[SIT]] SEED-Q-20260409-0900 S01 NEW RPT: SEED READY. C3 0900J", "latitude": 35.681236, "longitude": 139.767125}
+  ]
+}

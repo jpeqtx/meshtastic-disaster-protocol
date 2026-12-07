@@ -1,0 +1,7 @@
+{
+  "profiles": [
+    {"profile_id": "default-jp", "label": "日本標準", "operator_mode": "運用", "alert_visual_enabled": true, "font_scale": "100%", "high_contrast_enabled": false},
+    {"profile_id": "ops-jp", "label": "日本運用", "operator_mode": "運用", "alert_visual_enabled": true, "font_scale": "110%", "high_contrast_enabled": false},
+    {"profile_id": "audit-jp", "label": "日本監査", "operator_mode": "管理", "alert_visual_enabled": true, "font_scale": "100%", "high_contrast_enabled": true}
+  ]
+}

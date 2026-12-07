@@ -1,0 +1,5 @@
+{
+  "mqtt": {"enabled": false, "broker_host": "", "broker_port": 1883, "username": "", "password": "", "tls_enabled": false, "encryption_enabled": false, "json_enabled": false, "client_proxy_enabled": false, "map_reporting_enabled": false, "root_topic": "msh/JP", "subscribe_topic": "msh/#", "publish_topic": "msh/test"},
+  "network": {"ntp_server": "ntp.nict.jp", "wifi_enabled": false, "wifi_ssid": "", "wifi_psk": "", "ethernet_enabled": false, "ipv4_mode": "DHCP", "static_ip": "", "gateway": "", "subnet": "", "dns": "", "rsyslog_server": ""},
+  "lora": {"region": "JP", "modem_preset": "LONG_FAST", "bandwidth": "125", "spreading_factor": "12", "coding_rate": "4/5", "tx_power": "17", "hop_limit": "3"}
+}

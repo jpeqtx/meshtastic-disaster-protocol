@@ -1,0 +1,5 @@
+[
+  {"name": "PWR/WAT/ROD/OUT", "phase": "3 STABILIZE", "category": "lifeline", "raw_text": "[[SIT]] GEN-U-20260407-1200 S01 NEW RPT: PWR WAT ROD OUT. C3 1205J", "notes": "ライフライン即時共有用"},
+  {"name": "RAIN BAND", "phase": "2 LIFE-SAFETY", "category": "flood", "raw_text": "[[ALR]] FUK-P-20260329-1810 S01 NEW RPT: RAIN BAND STAY HIGH UG NO. A2 1812J", "notes": "豪雨時の高所確保"},
+  {"name": "STAY HIGH", "phase": "2 LIFE-SAFETY", "category": "flood", "raw_text": "[[SIT]] FUK-P-20260329-1810 S02 WIP RPT: STAY HIGH UG NO. A2 1815J", "notes": "地下空間回避"}
+]

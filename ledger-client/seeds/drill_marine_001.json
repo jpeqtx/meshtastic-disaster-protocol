@@ -1,0 +1,35 @@
+[
+  {
+    "scenario_id": "drill-marine-001",
+    "scenario_type": "marine",
+    "title": "海洋遭難ドリル",
+    "timeline": [
+      {
+        "offset_min": 0,
+        "title": "浸水漂流",
+        "priority": "SOS",
+        "raw_text": "[[SOS]] KOB-O-20260708-0635 S01 NEW REQ: TAKW ADRF 3POB. CFM 0638J",
+        "notes": "浸水・漂流"
+      },
+      {
+        "offset_min": 8,
+        "title": "救命措置",
+        "priority": "EMG",
+        "raw_text": "[[EMG]] KOB-O-20260708-0635 S02 WIP RPT: PFD ALL DSC DONE. C3 0646J",
+        "notes": "一次救難補助"
+      },
+      {
+        "offset_min": 16,
+        "title": "海保連携",
+        "priority": "ADM",
+        "raw_text": "[[ADM]] KOB-O-20260708-0635 S03 WIP CAL: PCG. C3 0654J",
+        "notes": "海保へ橋渡し"
+      }
+    ],
+    "expected_outcomes": [
+      "海洋遭難コードを扱う",
+      "公式 distress と補助通信を混同しない",
+      "海保向け bridge を生成"
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "scenario_id": "drill-flood-001",
+    "scenario_type": "flood",
+    "title": "豪雨孤立ドリル",
+    "timeline": [
+      {"offset_min": 0, "title": "線状降水帯警報", "priority": "EMG", "raw_text": "[[EMG]] FUK-P-20260407-1800 S01 NEW RPT: RAIN BAND STAY HIGH UG NO. A2 1802J", "notes": "高所確保"},
+      {"offset_min": 8, "title": "道路冠水", "priority": "SIT", "raw_text": "[[SIT]] FUK-P-20260407-1800 S02 WIP RPT: ROD WAT OUT SEC-A. C3 1810J", "notes": "孤立兆候"}
+    ],
+    "expected_outcomes": ["Phase 2 の送信規律を維持", "不要な長文化を抑止", "定型文を再利用"]
+  }
+]

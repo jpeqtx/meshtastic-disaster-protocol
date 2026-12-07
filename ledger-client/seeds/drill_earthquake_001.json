@@ -1,0 +1,13 @@
+[
+  {
+    "scenario_id": "drill-earthquake-001",
+    "scenario_type": "earthquake",
+    "title": "震災初動ドリル",
+    "timeline": [
+      {"offset_min": 0, "title": "初動SOS", "priority": "SOS", "raw_text": "[[SOS]] SEN-Q-20260407-0900 S01 NEW REQ: COL TRP 2PAX 1RED 1YLW. B2 0902J", "notes": "救助優先"},
+      {"offset_min": 5, "title": "道路閉塞報", "priority": "SIT", "raw_text": "[[SIT]] SEN-Q-20260407-0900 S02 WIP RPT: ROD BLK BRIDGE NO. C3 0907J", "notes": "代替路検討"},
+      {"offset_min": 12, "title": "外部橋渡し", "priority": "ADM", "raw_text": "[[ADM]] SEN-Q-20260407-0900 S03 ACK RPT: FIRE LINKED 2PAX TRIAGE. B2 0914J", "notes": "行政/消防へ平文化"}
+    ],
+    "expected_outcomes": ["案件ID維持", "SEQ順維持", "外部橋渡し文を生成", "監査記録を残す"]
+  }
+]

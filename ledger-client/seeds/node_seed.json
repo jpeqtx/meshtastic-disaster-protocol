@@ -1,0 +1,5 @@
+{
+  "nodes": [
+    {"node_id": "!seedbase", "short_name": "BASE", "long_name": "Seed Base", "last_heard": "2026/04/09 09:00:00", "battery_level": "100", "rssi": "-70", "snr": "8.0", "latitude": 35.681236, "longitude": 139.767125, "altitude": 10, "raw": {}}
+  ]
+}

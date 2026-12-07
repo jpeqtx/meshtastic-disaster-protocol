@@ -1,0 +1,28 @@
+[
+  {
+    "scenario_id": "drill-typhoon-001",
+    "scenario_type": "typhoon",
+    "title": "台風被害ドリル",
+    "timeline": [
+      {
+        "offset_min": 0,
+        "title": "台風進行報",
+        "priority": "SIT",
+        "raw_text": "[[SIT]] OKA-Y-20260407-1100 S01 NEW RPT: WAT ROD OUT. C3 1102J",
+        "notes": "広域被害"
+      },
+      {
+        "offset_min": 10,
+        "title": "避難支援要請",
+        "priority": "EMG",
+        "raw_text": "[[EMG]] OKA-Y-20260407-1100 S02 WIP REQ: EVQ 20PAX. C3 1112J",
+        "notes": "避難支援"
+      }
+    ],
+    "expected_outcomes": [
+      "広域被害を短文化",
+      "避難人数を扱う",
+      "bridge 文面を生成"
+    ]
+  }
+]

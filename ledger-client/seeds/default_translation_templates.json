@@ -1,0 +1,38 @@
+[
+  {
+    "template_type": "plain",
+    "audience": "internal",
+    "title": "内部平文化",
+    "body_template": "{timestamp} {incident_id} / {priority_label} / {category_label} / {seq} / {status_label}・{action_label} / {body_human} / 人数: {people} / 評価: {confidence_label}"
+  },
+  {
+    "template_type": "external",
+    "audience": "自治体",
+    "title": "行政向け標準",
+    "body_template": "{timestamp}、{area}エリア案件 {incident_id}。優先度 {priority_label}。{category_label}案件として受理。内容: {body_human}。人数・属性: {people}。必要支援: {need}。危険継続性: {danger}。情報源評価: {source_eval}。"
+  },
+  {
+    "template_type": "external",
+    "audience": "消防",
+    "title": "消防向け標準",
+    "body_template": "{timestamp}、{area}エリア案件 {incident_id}。{priority_label}。{status_label}・{action_label}。内容: {body_human}。人数・属性: {people}。消防要点: {need}。危険継続性: {danger}。情報源評価: {source_eval}。"
+  },
+  {
+    "template_type": "external",
+    "audience": "医療",
+    "title": "医療向け標準",
+    "body_template": "{timestamp}、{area}エリア案件 {incident_id}。{priority_label}。内容: {body_human}。傷病者情報: {people}。医療要点: {need}。危険継続性: {danger}。情報源評価: {source_eval}。"
+  },
+  {
+    "template_type": "external",
+    "audience": "避難所",
+    "title": "避難所向け標準",
+    "body_template": "{timestamp}、{area}エリア案件 {incident_id}。内容: {body_human}。人数・属性: {people}。必要対応: {need}。危険継続性: {danger}。"
+  },
+  {
+    "template_type": "external",
+    "audience": "警察",
+    "title": "警察向け標準",
+    "body_template": "{timestamp}、{area}エリア案件 {incident_id}。{priority_label}。内容: {body_human}。人数・属性: {people}。警察要点: {need}。危険継続性: {danger}。情報源評価: {source_eval}。"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "scenario_id": "drill-fire-001",
+    "scenario_type": "fire",
+    "title": "火災延焼ドリル",
+    "timeline": [
+      {
+        "offset_min": 0,
+        "title": "火災初報",
+        "priority": "SOS",
+        "raw_text": "[[SOS]] OSA-I-20260407-2010 S01 NEW REQ: FIRE BOOM 3PAX 1RED. B2 2012J",
+        "notes": "延焼危険"
+      },
+      {
+        "offset_min": 5,
+        "title": "進入障害",
+        "priority": "EMG",
+        "raw_text": "[[EMG]] OSA-I-20260407-2010 S02 WIP RPT: ROD BLK. C3 2017J",
+        "notes": "進入困難"
+      },
+      {
+        "offset_min": 13,
+        "title": "外部連携",
+        "priority": "ADM",
+        "raw_text": "[[ADM]] OSA-I-20260407-2010 S03 WIP CAL: PFIRE PEMS. C3 2025J",
+        "notes": "消防・医療連携"
+      }
+    ],
+    "expected_outcomes": [
+      "消防向け bridge を生成",
+      "トリアージ情報を維持",
+      "進入可否を共有"
+    ]
+  }
+]

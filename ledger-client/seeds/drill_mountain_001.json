@@ -1,0 +1,35 @@
+[
+  {
+    "scenario_id": "drill-mountain-001",
+    "scenario_type": "mountain",
+    "title": "山岳遭難ドリル",
+    "timeline": [
+      {
+        "offset_min": 0,
+        "title": "遭難初報",
+        "priority": "SOS",
+        "raw_text": "[[SOS]] HAK-K-20260420-1510 S01 NEW REQ: LOST 2PAX LAST RIDG ALT 1800. PRB 1514J",
+        "notes": "尾根・標高帯"
+      },
+      {
+        "offset_min": 10,
+        "title": "転落重症",
+        "priority": "EMG",
+        "raw_text": "[[EMG]] HAK-K-20260420-1510 S02 WIP RPT: FALL 1RED. C3 1524J",
+        "notes": "傷病進展"
+      },
+      {
+        "offset_min": 17,
+        "title": "着陸帯照会",
+        "priority": "ADM",
+        "raw_text": "[[ADM]] HAK-K-20260420-1510 S03 WIP CAL: LZ PRB. C3 1531J",
+        "notes": "ヘリ可否"
+      }
+    ],
+    "expected_outcomes": [
+      "山岳用コードを扱う",
+      "位置・人数・標高帯を維持",
+      "救助側に渡せる平文化を生成"
+    ]
+  }
+]

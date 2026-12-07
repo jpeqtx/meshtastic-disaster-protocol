@@ -1,0 +1,28 @@
+[
+  {
+    "scenario_id": "drill-radiation-001",
+    "scenario_type": "radiation",
+    "title": "放射線防護ドリル",
+    "timeline": [
+      {
+        "offset_min": 0,
+        "title": "放射線防護初報",
+        "priority": "EMG",
+        "raw_text": "[[EMG]] FKS-N-20260407-0910 S01 NEW RPT: RAD SEAL EVQ. B2 0912J",
+        "notes": "屋内退避優先"
+      },
+      {
+        "offset_min": 12,
+        "title": "配布要請",
+        "priority": "SIT",
+        "raw_text": "[[SIT]] FKS-N-20260407-0910 S02 WIP REQ: PPE N95. C3 0924J",
+        "notes": "防護資材"
+      }
+    ],
+    "expected_outcomes": [
+      "RAD / SEAL / EVQ の優先関係を維持",
+      "避難と防護を混同しない",
+      "行政 bridge を生成"
+    ]
+  }
+]

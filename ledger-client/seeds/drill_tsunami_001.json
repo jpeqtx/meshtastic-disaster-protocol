@@ -1,0 +1,28 @@
+[
+  {
+    "scenario_id": "drill-tsunami-001",
+    "scenario_type": "tsunami",
+    "title": "津波避難ドリル",
+    "timeline": [
+      {
+        "offset_min": 0,
+        "title": "津波避難警報",
+        "priority": "ALR",
+        "raw_text": "[[ALR]] MYG-T-20260407-0610 S01 NEW EVQ: EVQ HIGH GND. B2 0612J",
+        "notes": "高台避難"
+      },
+      {
+        "offset_min": 7,
+        "title": "孤立報",
+        "priority": "SOS",
+        "raw_text": "[[SOS]] MYG-T-20260407-0610 S02 WIP REQ: OUT 5PAX. C3 0619J",
+        "notes": "孤立発生"
+      }
+    ],
+    "expected_outcomes": [
+      "ALR を訓練で扱う",
+      "避難誘導と救助要請を区別",
+      "人数を維持"
+    ]
+  }
+]

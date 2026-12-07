@@ -1,0 +1,10 @@
+{
+  "region_prefixes": [
+    {"code": "TKY", "label": "東京"},
+    {"code": "KNG", "label": "神奈川"},
+    {"code": "CHB", "label": "千葉"},
+    {"code": "STM", "label": "埼玉"},
+    {"code": "FKS", "label": "福島"},
+    {"code": "OSA", "label": "大阪"}
+  ]
+}

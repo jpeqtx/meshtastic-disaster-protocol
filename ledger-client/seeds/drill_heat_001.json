@@ -1,0 +1,28 @@
+[
+  {
+    "scenario_id": "drill-heat-001",
+    "scenario_type": "heat",
+    "title": "暑熱停電複合ドリル",
+    "timeline": [
+      {
+        "offset_min": 0,
+        "title": "停電初報",
+        "priority": "EMG",
+        "raw_text": "[[EMG]] TKY-H-20260407-1230 S01 NEW RPT: PWR OUT. C3 1232J",
+        "notes": "冷房停止"
+      },
+      {
+        "offset_min": 9,
+        "title": "酸素・医療支援",
+        "priority": "SOS",
+        "raw_text": "[[SOS]] TKY-H-20260407-1230 S02 WIP REQ: OXY MED 2RED. B2 1241J",
+        "notes": "脆弱者対応"
+      }
+    ],
+    "expected_outcomes": [
+      "暑熱複合を共有",
+      "医療要請を維持",
+      "一般チャネルへ過度な個人情報を出さない"
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "scenario_id": "drill-chemical-001",
+    "scenario_type": "chemical",
+    "title": "化学災害ドリル",
+    "timeline": [
+      {
+        "offset_min": 0,
+        "title": "化学剤疑い",
+        "priority": "EMG",
+        "raw_text": "[[EMG]] OSA-C-20260407-1012 S01 NEW RPT: CHEM SEAL EVQ. B2 1014J",
+        "notes": "屋内退避・避難"
+      },
+      {
+        "offset_min": 8,
+        "title": "除染物資要請",
+        "priority": "SIT",
+        "raw_text": "[[SIT]] OSA-C-20260407-1012 S02 WIP REQ: PPE N95 MED. C3 1022J",
+        "notes": "防護資機材"
+      }
+    ],
+    "expected_outcomes": [
+      "SEAL / EVQ の意味を維持",
+      "個人情報を出さない",
+      "外部橋渡し文を整形"
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "scenario_id": "drill-biological-001",
+    "scenario_type": "biological",
+    "title": "生物災害ドリル",
+    "timeline": [
+      {
+        "offset_min": 0,
+        "title": "隔離初報",
+        "priority": "EMG",
+        "raw_text": "[[EMG]] KYO-B-20260407-1030 S01 NEW RPT: BIO SEAL. PRB 1032J",
+        "notes": "初動隔離"
+      },
+      {
+        "offset_min": 11,
+        "title": "医療連携",
+        "priority": "ADM",
+        "raw_text": "[[ADM]] KYO-B-20260407-1030 S02 WIP CAL: PEMS PRESC. C3 1041J",
+        "notes": "医療照会"
+      }
+    ],
+    "expected_outcomes": [
+      "BIO 系コードを理解",
+      "一般チャネルへ詳細病名を出さない",
+      "医療連携へ橋渡し"
+    ]
+  }
+]

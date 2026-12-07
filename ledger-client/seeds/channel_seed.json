@@ -1,0 +1,7 @@
+{
+  "channels": [
+    {"index": 0, "name": "Primary", "uplink_enabled": true, "downlink_enabled": true, "mute": false},
+    {"index": 1, "name": "Ops", "uplink_enabled": true, "downlink_enabled": true, "mute": false},
+    {"index": 2, "name": "RFL", "uplink_enabled": false, "downlink_enabled": false, "mute": false}
+  ]
+}

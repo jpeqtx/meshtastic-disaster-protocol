@@ -1,0 +1,28 @@
+[
+  {
+    "scenario_id": "drill-landslide-001",
+    "scenario_type": "landslide",
+    "title": "土砂災害ドリル",
+    "timeline": [
+      {
+        "offset_min": 0,
+        "title": "土砂崩れ初報",
+        "priority": "SOS",
+        "raw_text": "[[SOS]] H01-L-20260407-0715 S01 NEW REQ: COL TRP 1PAX. B2 0717J",
+        "notes": "閉じ込め"
+      },
+      {
+        "offset_min": 9,
+        "title": "代替路確認",
+        "priority": "SIT",
+        "raw_text": "[[SIT]] H01-L-20260407-0715 S02 WIP RPT: ROD BLK. C3 0726J",
+        "notes": "道路閉塞"
+      }
+    ],
+    "expected_outcomes": [
+      "土砂と道路閉塞を区別",
+      "救助優先で送信",
+      "橋渡し文を生成"
+    ]
+  }
+]

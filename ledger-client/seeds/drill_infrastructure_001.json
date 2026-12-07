@@ -1,0 +1,28 @@
+[
+  {
+    "scenario_id": "drill-infrastructure-001",
+    "scenario_type": "infrastructure",
+    "title": "ライフライン断絶ドリル",
+    "timeline": [
+      {
+        "offset_min": 0,
+        "title": "停電断水初報",
+        "priority": "EMG",
+        "raw_text": "[[EMG]] TKY-U-20260407-0730 S01 NEW RPT: PWR WAT OUT SEC-A. B2 0732J",
+        "notes": "複合障害"
+      },
+      {
+        "offset_min": 9,
+        "title": "燃料要請",
+        "priority": "SIT",
+        "raw_text": "[[SIT]] TKY-U-20260407-0730 S02 WIP REQ: GAS BAT SEND. C3 0741J",
+        "notes": "継続運用確保"
+      }
+    ],
+    "expected_outcomes": [
+      "ライフラインコードを再利用",
+      "物資/燃料要求を短文化",
+      "橋渡し文を生成"
+    ]
+  }
+]
