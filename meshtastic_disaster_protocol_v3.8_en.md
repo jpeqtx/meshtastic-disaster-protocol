@@ -45,29 +45,101 @@ When handing information off to outside organizations, it must always be convert
 ### 0-1. See the Big Picture First
 
 The first thing to remember is simple. Field stations send short factual reports. Communications control sets priorities. Liaison personnel convert information into plain language for external organizations. Record staff maintain case IDs and correction history. The first step in reducing confusion is not to mix up who is responsible for what.  
-![mep_01](images/mep_01.png)  
+```mermaid
+flowchart LR
+    A["<b>Field Station</b><br/>Casualties found<br/>Initial short report sent<br/>Entrapment, fire, injuries"] --> B["<b>Communications Control NETCTL</b><br/>Prioritization<br/>Phase management<br/>Congestion control"]
+    B --> C["<b>Liaison LNO</b><br/>Plain-language conversion for external use<br/>Notification<br/>Handoff"]
+    C --> D["<b>External Organizations</b><br/>Municipalities, hospitals<br/>Volunteer organizations, NPOs<br/>Fire, EMS, police, Coast Guard, SDF"]
+    C --> E["<b>Recordkeeping SCRIBE / RFL</b><br/>Ledger entry and correction<br/>Recording safety and missing-person information"]
+    E -.-> N["1) On the first report, a field station sends only short facts.<br/>2) Communications Control decides what to prioritize and what to stop.<br/>3) The liaison translates internal codes into plain language for external organizations and hands them over.<br/>4) Recordkeeping maintains case IDs and manages corrections and missing-person inquiries."]
+    classDef peach fill:#FDECEA,stroke:#D96C5F,color:#33475B
+    classDef green fill:#E7F2E3,stroke:#6FA662,color:#33475B
+    classDef yellow fill:#FFF3D4,stroke:#D9A82E,color:#33475B
+    classDef gray fill:#EDF0F3,stroke:#8496A8,color:#33475B
+    classDef blue fill:#E2ECF8,stroke:#5B84B8,color:#33475B
+    classDef note fill:#F7F9FA,stroke:#C4CED8,color:#33475B
+    class A peach
+    class B green
+    class C yellow
+    class D gray
+    class E blue
+    class N note
+```
 **Figure A. Overall View of This Protocol**  
 A diagram for understanding who sends what, and to where.
 
 ### 0-2. What to Prioritize Immediately After Disaster Onset
 
 A common failure in disasters is trying to transmit too much information. Immediately after impact, do not send everything; prioritize only the information directly tied to saving lives. Understand by phase what can be transmitted at each stage.  
-![mep_02](images/mep_02.png)  
+```mermaid
+flowchart LR
+    P0["<b>PHASE 0 PREPARE</b><br/>Check settings<br/>Update canned messages<br/>Training"] --> P1["<b>PHASE 1 IMPACT</b><br/>Prioritize [[SOS]] [[EMG]]"]
+    P1 --> P2["<b>PHASE 2 LIFE-SAFETY</b><br/>Rescue, fire, transport<br/>Road closures"]
+    P2 --> P3["<b>PHASE 3 STABILIZE</b><br/>Supplies, shelters, infrastructure"]
+    P3 --> P4["<b>PHASE 4 SUSTAIN</b><br/>Scheduled reports<br/>Handoffs<br/>Power saving"]
+    P4 -.-> N["<b>Notes</b><br/>- In Phase 1, stop chatter, long discussions, missing-person lists, and transmission of personal information.<br/>- In Phase 2, prioritize directly confirmed (EYE / CFM) information, and separate unconfirmed information as PRB / UNC.<br/>- On transition to Phase 3, begin (expand) supplies, shelters, infrastructure, missing persons, and safety inquiries."]
+    classDef blue fill:#E2ECF8,stroke:#5B84B8,color:#33475B
+    classDef peach fill:#FDECEA,stroke:#D96C5F,color:#33475B
+    classDef yellow fill:#FFF3D4,stroke:#D9A82E,color:#33475B
+    classDef gray fill:#EDF0F3,stroke:#8496A8,color:#33475B
+    classDef note fill:#F7F9FA,stroke:#C4CED8,color:#33475B
+    class P0 blue
+    class P1 peach
+    class P2 yellow
+    class P3 blue
+    class P4 gray
+    class N note
+```
 **Figure B. Priorities by Phase**  
 A diagram showing what should be transmitted from immediate impact through prolonged operations.
 
 ### 0-3. How to Read the Standard Syntax
 
 The short reports in this protocol may look difficult, but in practice they consist of the sequence: “priority,” “case ID,” “SEQ,” “status,” “action,” “body,” “confidence,” and “report time.” The key point is that the time inside the case ID is for identifying the incident, while the time at the end is the time of that specific report. They do not mean the same thing.  
-![mep_03](images/mep_03.png)
-
+```mermaid
+flowchart TB
+    MSG["[[SOS]] MAI-Q-20260329-1430 S03 WIP RPT: COL TRP 2PAX 1RED. B2 1451J"]
+    MSG --> C1["[[SOS]]<br/>Priority (life-threatening)"]
+    MSG --> C2["MAI-Q-20260329-1430<br/>Case ID (area, disaster type, filing time)"]
+    MSG --> C3["S03<br/>SEQ (third report on the same case)"]
+    MSG --> C4["WIP<br/>Status (in progress)"]
+    MSG --> C5["RPT<br/>Action (report)"]
+    MSG --> C6["COL TRP ...<br/>Body (what is happening)"]
+    MSG --> C7["B2<br/>Confidence"]
+    MSG --> C8["1451J<br/>Report time"]
+    C6 -.-> M["<b>Meaning</b><br/>Information with a life threat that must be given the highest priority. An earthquake case in Maizuru City. The third report. A report on a case in progress.<br/>A building has collapsed. People are trapped. Two people. One of them is red-tagged.<br/>The reporter personally witnessed it alone. Sent at 14:51 Japan time."]
+    M -.-> K["<b>Key points</b><br/>- The time inside the case ID is the time for identifying that case.<br/>- SEQ (sequence number) shows which report on that case this is. It is incremented as S01, S02, S03, and so on.<br/>- The time at the end shows when this report was observed and sent.<br/>- Therefore, the time in the case ID and the report time are not necessarily the same.<br/>- The year may be omitted at the discretion of the communications control operator. However, the year must always be recorded in the management ledger."]
+    classDef head fill:#E2ECF8,stroke:#5B84B8,color:#243B53
+    classDef chip fill:#EDF2F8,stroke:#8496A8,color:#33475B
+    classDef note fill:#F7F9FA,stroke:#C4CED8,color:#33475B
+    class MSG head
+    class C1,C2,C3,C4,C5,C6,C7,C8 chip
+    class M,K note
+```
 **Figure C. How to Read the Standard Syntax (with SEQ)**  
 A diagram for reading the time in the case ID separately from the report order and report time of each update.
 
 ### 0-4. Think About Confidence First in Three Levels
 
 If users try to judge confidence too finely from the beginning, beginners easily become uncertain. Therefore, this protocol first organizes confidence into three levels—CFM / PRB / UNC—and only later, if necessary, maps them to A1–E5. The crucial point is not to mix unconfirmed information with confirmed information.  
-![mep_04](images/mep_04.png)  
+```mermaid
+flowchart TB
+    Q["Did you see that information yourself,<br/>or is there official confirmation?"]
+    Q --> CFM["<b>CFM</b><br/>Directly witnessed<br/>Official information<br/>Multiple confirmations"]
+    Q --> PRB["<b>PRB</b><br/>Heard from a trusted person<br/>Consistent but unconfirmed"]
+    Q --> UNC["<b>UNC</b><br/>Social media, rumors, single hearsay<br/>No corroboration"]
+    UNC -.-> N["- FEMA defines information reliability (confidence) in 8 levels, but in the field it is not easy to assign codes according to the definitions.<br/>- Therefore, this protocol also allows notation with the three codes in the diagram above.<br/>- As a guide, judge CFM as A1 / A2, PRB as B2 / C3, and UNC as D4 / E5.<br/>- However, when recording in the ledger, use the 8-level definitions as much as possible."]
+    classDef head fill:#E2ECF8,stroke:#5B84B8,color:#33475B
+    classDef green fill:#E7F2E3,stroke:#6FA662,color:#33475B
+    classDef yellow fill:#FFF3D4,stroke:#D9A82E,color:#33475B
+    classDef peach fill:#FDECEA,stroke:#D96C5F,color:#33475B
+    classDef note fill:#F7F9FA,stroke:#C4CED8,color:#33475B
+    class Q head
+    class CFM green
+    class PRB yellow
+    class UNC peach
+    class N note
+```
 **Figure D. How to Determine Confidence**  
 Start by judging with CFM / PRB / UNC.
 
@@ -1278,7 +1350,26 @@ Minimum indicators for evaluating not only traffic volume but also the quality o
 
 Shows the flow in which internal short reports are converted through control and liaison into plain language for outside organizations, and responses return to the closed network with a case number.
 
-![mep_05](images/mep_05.png)  
+```mermaid
+flowchart LR
+    F["<b>Fire Site OPS Field Station</b><br/>Damage found<br/>Short report created and sent"] <--> L["<b>LoRa Network Meshtastic</b><br/>Code transmission<br/>Tracking and management by case ID"]
+    L <--> H["<b>Control / Liaison Base</b><br/>Reception and ledger entry<br/>Plain-language conversion<br/>Deciding whether to contact external organizations"]
+    H <--> X1["<b>External Organizations</b><br/>Fire, EMS, police, Coast Guard,<br/>SDF, volunteer organizations, etc.<br/>decide on dispatch"]
+    H <--> X2["<b>External Organizations</b><br/>Municipalities, hospitals, shelters, etc.<br/>handle reception and coordination"]
+    X2 -.-> N["1) Received short report [[SOS]] MAI-Q-20260329-1430 S02 WIP REQ: COL TRP 2PAX 1RED CAL PFIRE. A1 1438J<br/>2) The liaison converts it into plain language:<br/>14:38. A building has collapsed in the Maizuru area. Two people trapped, one of them red-tagged. Requesting a rescue team. This information is A1.<br/>3) Responses from external organizations return to the LoRa network with ACK / WIP / ARRV / CLO and the case ID."]
+    classDef peach fill:#FDECEA,stroke:#D96C5F,color:#33475B
+    classDef green fill:#E7F2E3,stroke:#6FA662,color:#33475B
+    classDef yellow fill:#FFF3D4,stroke:#D9A82E,color:#33475B
+    classDef gray fill:#EDF0F3,stroke:#8496A8,color:#33475B
+    classDef blue fill:#E2ECF8,stroke:#5B84B8,color:#33475B
+    classDef note fill:#F7F9FA,stroke:#C4CED8,color:#33475B
+    class F peach
+    class L green
+    class H yellow
+    class X1 gray
+    class X2 blue
+    class N note
+```
 **Figure 1. Information Handoff Flow**  
 Internal code → control/liaison → external plain-language conversion → return of response
 
@@ -1286,7 +1377,27 @@ Internal code → control/liaison → external plain-language conversion → ret
 
 A case starts as NEW and follows the basic path of ACK, WIP, ARRV, and CLO. Holds, corrections, negations, and false-information handling remain in the history while preserving the case ID.
 
-![mep_06](images/mep_06.png)  
+```mermaid
+flowchart LR
+    NEW["<b>NEW</b><br/>Newly registered"] --> ACK["<b>ACK</b><br/>Accepted"]
+    ACK --> WIP["<b>WIP</b><br/>In progress"]
+    WIP --> ARRV["<b>ARRV</b><br/>Arrived"]
+    ARRV --> CLO["<b>CLO</b><br/>Completed"]
+    WIP --> HLD["<b>HLD</b><br/>Danger, weather, lack of resources, TTL exceeded<br/>Awaiting update"]
+    WIP --> COR["<b>COR</b><br/>Correction of numbers, place, items, confidence<br/>Keep the old report"]
+    ARRV --> NEG["<b>NEG / FAK / SCM</b><br/>Cancellation as unfounded<br/>Guard against false information, rumors, and fraud"]
+    NEG -.-> N["<b>Principle</b><br/>- Short reports are never deleted.<br/>(The case ID is maintained, and the record is updated to the latest state while making the history explicit with COR, NEG, and FAK.)"]
+    classDef blue fill:#E2ECF8,stroke:#5B84B8,color:#33475B
+    classDef green fill:#E7F2E3,stroke:#6FA662,color:#33475B
+    classDef yellow fill:#FFF3D4,stroke:#D9A82E,color:#33475B
+    classDef peach fill:#FDECEA,stroke:#D96C5F,color:#33475B
+    classDef note fill:#F7F9FA,stroke:#C4CED8,color:#33475B
+    class NEW,ACK,WIP,ARRV,CLO blue
+    class HLD green
+    class COR yellow
+    class NEG peach
+    class N note
+```
 **Figure 2. Case Lifecycle**  
 The basic route of a case and the branches for hold, correction, negation, and false-information handling
 
@@ -1294,7 +1405,25 @@ The basic route of a case and the branches for hold, correction, negation, and f
 
 Shows the role allocation and physical placement concepts for field nodes, elevated relays, base stations, and external organizations. Relays are kept to the minimum necessary, and base stations handle external liaison and audit.
 
-![mep_07](images/mep_07.png)  
+```mermaid
+flowchart LR
+    S1["<b>Field Station</b><br/>CLIENT / CLIENT_MUTE<br/>(shelters, sites, mobile teams)"] --> S2["<b>Elevated Relay Station</b><br/>Minimum necessary CLIENT_BASE / relay points<br/>(roofs, rooftops, line-of-sight points)"]
+    S2 --> S3["<b>Base Station</b><br/>GATE CLIENT_BASE + ledger, maps, group operations, audit<br/>(hospitals, headquarters, supply bases)"]
+    S3 --> S4["<b>External Organizations</b><br/>Municipalities, hospitals<br/>Volunteer organizations, NPOs<br/>Fire, EMS, police, Coast Guard, SDF"]
+    S1 -.-> N1["<b>Placement principles</b><br/>Do not increase field stations too much.<br/>Keep transmissions short.<br/>Share position only when necessary."]
+    S2 -.-> N2["<b>Relay principles</b><br/>Avoid overuse of ROUTER / REPEATER.<br/>Place 1-2 stations at elevated locations.<br/>Prefer devices with independent power where possible."]
+    S3 -.-> N3["<b>Base-station principles</b><br/>External liaison, plain-language conversion, scheduled distribution, individual inquiries, and audit are handled at the base station."]
+    classDef peach fill:#FDECEA,stroke:#D96C5F,color:#33475B
+    classDef green fill:#E7F2E3,stroke:#6FA662,color:#33475B
+    classDef yellow fill:#FFF3D4,stroke:#D9A82E,color:#33475B
+    classDef gray fill:#EDF0F3,stroke:#8496A8,color:#33475B
+    classDef note fill:#F7F9FA,stroke:#C4CED8,color:#33475B
+    class S1 peach
+    class S2 green
+    class S3 yellow
+    class S4 gray
+    class N1,N2,N3 note
+```
 **Figure 3. Recommended Topology and Role Allocation**  
 Relationships among field stations, base stations, gateway stations, and outside organizations, and the concept of physical placement
 
